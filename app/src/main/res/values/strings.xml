@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">HydroLog</string>
+    <string name="count_fmt">%1$d / %2$d glasses</string>
+    <string name="ml_fmt">%1$d ml</string>
+    <string name="status_go">Keep drinking 💧</string>
+    <string name="status_done">Target reached — nice!</string>
+    <string name="btn_drink">+ 1 Glass (250ml)</string>
+    <string name="btn_reset">Reset today</string>
+    <string name="ad_label">Ad</string>
+    <string name="privacy_title">Privacy Policy</string>
+    <string name="privacy_body">HydroLog stores your daily water count locally on your device — nothing is uploaded.
+\n\nThis app shows ads via Google AdMob. Google and its advertising partners may collect and process anonymous data for ad personalization per their policies.
+\n\nGoogle Privacy Policy: https://policies.google.com/privacy
+\n\nContact: crowja@live.com</string>
+</resources>
