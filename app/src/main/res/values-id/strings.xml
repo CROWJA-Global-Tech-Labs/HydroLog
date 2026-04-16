@@ -1,15 +1,22 @@
 <resources>
     <string name="app_name">HydroLog</string>
-    <string name="count_fmt">%1$d / %2$d gelas</string>
-    <string name="ml_fmt">%1$d ml</string>
-    <string name="status_go">Ayo minum lagi 💧</string>
-    <string name="status_done">Target tercapai — mantap!</string>
-    <string name="btn_drink">+ 1 Gelas (250ml)</string>
+    <string name="your_weight_kg">Berat badan (kg) — menentukan target harian</string>
+    <string name="goal_default_hint">Target default: 2000 ml. Isi berat untuk target personal (30 ml × kg).</string>
+    <string name="quick_add">Tambah cepat</string>
+    <string name="ml_200">+200 ml</string>
+    <string name="ml_300">+300 ml</string>
+    <string name="ml_500">+500 ml</string>
+    <string name="btn_drink_glass">+ 1 Gelas (250 ml)</string>
     <string name="btn_reset">Reset hari ini</string>
+    <string name="status_done">Target tercapai!</string>
+    <string name="status_go">Ayo lanjut</string>
+    <string name="streak_fmt">Streak: %1$d hari capai target</string>
     <string name="ad_label">Iklan</string>
     <string name="privacy_title">Kebijakan Privasi</string>
     <string name="privacy_body">HydroLog menyimpan catatan air minum harian secara lokal di perangkat — tidak ada yang diunggah.
 \n\nAplikasi ini menampilkan iklan dari Google AdMob.
-\n\nKebijakan Privasi Google: https://policies.google.com/privacy
-\n\nKontak: crowja@live.com</string>
+\n\nKebijakan Privasi Google: https://policies.google.com/privacy</string>
+    <string name="custom_ml_hint">ml</string>
+    <string name="btn_add_custom">+ Tambah</string>
+    <string name="history_7day">7 hari terakhir</string>
 </resources>

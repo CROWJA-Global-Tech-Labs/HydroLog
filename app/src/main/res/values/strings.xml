@@ -1,15 +1,23 @@
 <resources>
     <string name="app_name">HydroLog</string>
-    <string name="count_fmt">%1$d / %2$d glasses</string>
-    <string name="ml_fmt">%1$d ml</string>
-    <string name="status_go">Keep drinking 💧</string>
-    <string name="status_done">Target reached — nice!</string>
-    <string name="btn_drink">+ 1 Glass (250ml)</string>
+    <string name="your_weight_kg">Your weight (kg) — sets your daily goal</string>
+    <string name="goal_default_hint">Default goal: 2000 ml. Enter weight for personalized goal (30 ml × kg).</string>
+    <string name="quick_add">Quick add</string>
+    <string name="ml_200">+200 ml</string>
+    <string name="ml_300">+300 ml</string>
+    <string name="ml_500">+500 ml</string>
+    <string name="btn_drink_glass">+ 1 Glass (250 ml)</string>
     <string name="btn_reset">Reset today</string>
+    <string name="status_done">Goal reached!</string>
+    <string name="status_go">Keep going</string>
+    <string name="streak_fmt">Streak: %1$d day(s) hitting goal</string>
+    <string name="ml_total_fmt">%1$d / %2$d ml</string>
     <string name="ad_label">Ad</string>
     <string name="privacy_title">Privacy Policy</string>
-    <string name="privacy_body">HydroLog stores your daily water count locally on your device — nothing is uploaded.
-\n\nThis app shows ads via Google AdMob. Google and its advertising partners may collect and process anonymous data for ad personalization per their policies.
-\n\nGoogle Privacy Policy: https://policies.google.com/privacy
-\n\nContact: crowja@live.com</string>
+    <string name="privacy_body">HydroLog stores only your daily water log on your device. No data is uploaded.
+\n\nThis app shows ads via Google AdMob.
+\n\nGoogle Privacy Policy: https://policies.google.com/privacy</string>
+    <string name="custom_ml_hint">ml</string>
+    <string name="btn_add_custom">+ Add</string>
+    <string name="history_7day">Last 7 days</string>
 </resources>

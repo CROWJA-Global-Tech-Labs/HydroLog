@@ -1,0 +1,13 @@
+<resources>
+    <color name="brand_primary">#0284C7</color>
+    <color name="brand_primary_dark">#075985</color>
+    <color name="brand_accent">#38BDF8</color>
+    <color name="brand_surface">#F0F9FF</color>
+    <color name="ic_launcher_background">#0284C7</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="divider">#E2E8F0</color>
+    <color name="ring_bg">#DBEAFE</color>
+    <color name="ad_bg">#F1F5F9</color>
+    <color name="ad_label">#94A3B8</color>
+</resources>

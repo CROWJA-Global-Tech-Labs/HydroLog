@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape android:shape="ring"
+            android:useLevel="false"
+            android:thickness="14dp"
+            android:innerRadius="80dp">
+            <solid android:color="@color/ring_bg" />
+        </shape>
+    </item>
+    <item android:id="@android:id/progress">
+        <rotate
+            android:fromDegrees="270"
+            android:toDegrees="270"
+            android:pivotX="50%"
+            android:pivotY="50%">
+            <shape android:shape="ring"
+                android:useLevel="true"
+                android:thickness="14dp"
+                android:innerRadius="80dp">
+                <solid android:color="@color/brand_primary" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>
